@@ -2,6 +2,7 @@ import streamlit as st
 from google import genai
 from pymongo import MongoClient
 from datetime import datetime
+import os
 import pandas as pd
 import smtplib
 from email.mime.text import MIMEText
@@ -11,7 +12,7 @@ from email.mime.text import MIMEText
 # =========================
 
 # Replace with your Gemini API Key
-GEMINI_API_KEY = "AIzaSyDCwycgwJXZ8DbtvkdROl2fn8DvlD2YeMI"
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "AIzaSyDCwycgwJXZ8DbtvkdROl2fn8DvlD2YeMI")
 
 # Replace with your MongoDB Atlas URL
 MONGO_URI = "mongodb+srv://codenixia_db:codenixia_db@vaibhav.ct2uz8s.mongodb.net/?appName=vaibhav"
